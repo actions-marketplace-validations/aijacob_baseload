@@ -12,7 +12,7 @@
   <a href="https://github.com/aijacob/baseload/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/aijacob/baseload/ci.yml?branch=main&label=CI&labelColor=0F1115" alt="CI"></a>
   <a href="https://github.com/marketplace/actions/baseload-agent-context-budget"><img src="https://img.shields.io/badge/Marketplace-baseload-F5A524?logo=github&labelColor=0F1115" alt="GitHub Marketplace"></a>
   <a href="#mcp-server"><img src="https://img.shields.io/badge/MCP-server-F3EEE3?labelColor=0F1115" alt="MCP server"></a>
-  <a href="https://github.com/aijacob/baseload/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-F3EEE3?labelColor=0F1115" alt="License: MIT"></a>
+  <a href="https://github.com/aijacob/baseload/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-F3EEE3?labelColor=0F1115" alt="License: Apache 2.0"></a>
   <img src="https://img.shields.io/badge/dependencies-0-F3EEE3?labelColor=0F1115" alt="Zero dependencies">
 </p>
 
@@ -295,4 +295,10 @@ Issues and pull requests are welcome, especially corrections to the load model w
 
 ## License
 
-[MIT](https://github.com/aijacob/baseload/blob/main/LICENSE) &copy; 2026 Athul Iyju Jacob
+[Apache 2.0](https://github.com/aijacob/baseload/blob/main/LICENSE) &copy; 2026 Athul Iyju Jacob
+
+**Using baseload in your own project?** If you share it or something built on it, keep the [NOTICE](https://github.com/aijacob/baseload/blob/main/NOTICE) file with it, as the license asks. A visible credit is optional and always welcome:
+
+```md
+[![Made with baseload](https://img.shields.io/badge/made_with-baseload-F3EEE3)](https://github.com/aijacob/baseload)
+```

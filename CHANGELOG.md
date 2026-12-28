@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- The license is now Apache 2.0 instead of MIT, with a NOTICE file that credits Athul Iyju Jacob. Versions already released stay under MIT.
+
 ## 0.1.1
 
 - README images, logo and links use full URLs, so they show on npmjs.com as well as GitHub.
